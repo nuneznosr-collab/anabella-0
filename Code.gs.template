@@ -1,0 +1,14 @@
+/* PLANTILLA DE BACKEND — no desplegar sin completar y probar la validación. */
+const SPREADSHEET_ID = 'CONFIGURAR_EN_APPS_SCRIPT';
+const SELLER_EMAIL = 'CONFIGURAR_EN_APPS_SCRIPT';
+
+function doPost(e) {
+  // TODO: validar payload, recalcular importes desde un catálogo de servidor,
+  // aplicar clave de idempotencia, registrar PEDIDOS y DETALLE DE PRODUCTOS,
+  // asignar promoción solo tras verificación real del pago, enviar notificaciones
+  // y devolver {success:true, orderId:"..."} únicamente después del registro.
+  return ContentService.createTextOutput(JSON.stringify({
+    success: false,
+    message: 'Backend pendiente de configuración y validación.'
+  })).setMimeType(ContentService.MimeType.JSON);
+}
